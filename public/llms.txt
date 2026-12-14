@@ -1,0 +1,11 @@
+# minesSwept
+
+> minesSwept is a free browser game: one shared 1,000 by 1,000 minesweeper board that everyone online plays at the same time. Everybody digs. Clear the field together, or one mine blows it for everyone. No account or download.
+
+## Pages
+- [Play](https://minesswept.com/): the live shared board.
+- [Stats](https://minesswept.com/stats/): round history and board statistics.
+
+## About
+- Made by Jon Telep (https://jonathantelep.com) at Telep IO LLC (https://telep.io).
+- Also served at https://mines.telep.io.
