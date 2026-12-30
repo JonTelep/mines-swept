@@ -17,6 +17,7 @@ const LINKS = [
   ["https://memes.telep.io/", "telep.io memes"],
   ["https://white.telep.io/", "white.telep.io, filming light and camera test"],
   ["https://seo.telep.io/", "AskMentions, see if AI answers mention you"],
+  ["https://rfps.telep.io/", "Free RFPs, government bids with plain-English summaries"],
 ];
 
 function walkHtml(dir, acc = []) {
